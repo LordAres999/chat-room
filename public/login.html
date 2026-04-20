@@ -1,0 +1,28 @@
+﻿<link rel="stylesheet" href="style.css">
+
+<div class="login-container">
+  <div class="login-card">
+    <div class="login-header">
+      <h2>Welcome to Chat</h2>
+      <p>Use your name and avatar to join the room.</p>
+    </div>
+
+    <div class="avatar-preview-box">
+      <img id="avatar-preview" alt="Avatar preview" />
+    </div>
+
+    <div class="field-group">
+      <label for="username">Username</label>
+      <input id="username" placeholder="Enter username" />
+    </div>
+
+    <div class="field-group">
+      <label for="avatar">Avatar URL</label>
+      <input id="avatar" placeholder="Enter avatar URL (optional)" />
+    </div>
+
+    <button class="primary-button" onclick="login()">Join Chat</button>
+  </div>
+</div>
+
+<script src="login.js"></script>

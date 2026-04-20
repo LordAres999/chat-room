@@ -1,0 +1,21 @@
+﻿<link rel="stylesheet" href="style.css">
+
+<div class="chat-container">
+  <div class="header">
+    <div>
+      <h3>💬 Chat Room</h3>
+      <p class="subtext">Messages show the sender's name and avatar.</p>
+    </div>
+    <div id="user-info"></div>
+  </div>
+
+  <div id="messages"></div>
+
+  <form id="form" class="chat-form">
+    <input id="input" placeholder="Type message..." autocomplete="off" />
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="chat.js"></script>
